@@ -1,3 +1,5 @@
+<p align="center"><strong>🇧🇷 Português</strong> · <a href="https://github.com/GugaChali/Autodashboard/blob/main/README.en.md">🇺🇸 English</a></p>
+
 # 📊 AutoDashboard
 
 > 🚧 **Status do Projeto:** Em desenvolvimento ativo.
@@ -24,7 +26,7 @@ Criar uma ferramenta simples e intuitiva onde qualquer pessoa possa carregar uma
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/GugaChali/Autodashboard.git
    cd Autodashboard
    ```
 
